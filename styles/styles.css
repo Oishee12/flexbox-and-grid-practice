@@ -1,0 +1,19 @@
+.container-anchor{
+    text-decoration: none;
+    color: rgb(70, 7, 7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.html-file{
+    height: 60px;
+    border: 1px solid maroon;
+    width: 50%;
+    /* display: flex; */
+   margin: 50px auto;
+   font-size: 2rem;
+   
+}
+.html-file:hover{
+    background-color: cadetblue;
+}
